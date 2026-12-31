@@ -1,0 +1,23 @@
+ZONA DE TIRO NO IPHONE (com salas pela internet)
+
+Esta pasta precisa estar em um site https. Abrir o arquivo direto no iPhone não funciona.
+
+COLOCAR NO AR (uma vez só, de graça, no GitHub Pages)
+1. No app Arquivos do iPhone, toque no zip para abrir a pasta.
+2. No Safari, entre em github.com, crie uma conta e um repositório público.
+3. No repositório: Add file > Upload files. Escolha todos os arquivos desta pasta e toque em Commit changes.
+4. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+5. Espere alguns minutos. O endereço aparece nessa mesma página.
+
+INSTALAR NO IPHONE
+Abra o endereço no Safari, toque em Compartilhar e em Adicionar à Tela de Início.
+Abra uma vez pelo ícone, com internet. Depois o jogo solo abre sem internet.
+Gire o iPhone de lado e desligue a trava de rotação.
+
+JOGAR JUNTO (iPhone, Android e PC, todos pelo mesmo site)
+1. Um toca em Multijogador > CRIAR SALA > CONVIDAR e manda o link.
+2. O outro abre o link, ou digita o código no jogo instalado, e toca em ENTRAR.
+3. O anfitrião toca em INICIAR JOGO. Até 4 pessoas.
+O anfitrião não pode sair do jogo nem apagar a tela.
+As salas usam o serviço gratuito do PeerJS para um aparelho achar o outro. Se ele estiver fora do ar, não dá para criar sala.
+Se não conectar pelo 4G, tentem no mesmo Wi-Fi.
